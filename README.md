@@ -1,2 +1,5 @@
 # arc-line
-Lightweight WebAssembly utilities and helpers (arc-line)
+
+Lightweight `WebAssembly` utilities maintained by @synthrootx.
+
+- Focus: Writing maintainable services with clear boundaries and fast tests.
